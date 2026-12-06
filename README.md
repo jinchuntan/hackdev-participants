@@ -4,6 +4,12 @@ Participant kit for HackDev Convergence 1.0, Saturday 30 January 2027, Xsolla Cu
 
 **Start here:** [Open the participant handbook](handbook.pdf). For offline use, download the whole repository as a ZIP and extract it first. The event badge comes preloaded.
 
+## On your own laptop
+
+Install Python 3 before the event if you plan to generate case files or use recovery. On Windows, PuTTY provides the serial terminal. Wireshark opens the Frames file and GTKWave opens the Signal file. At a prepared village station, start directly with the badge.
+
+[Python](https://www.python.org/downloads/) · [PuTTY for Windows](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) · [Wireshark](https://www.wireshark.org/download.html) · [GTKWave](https://gtkwave.github.io/gtkwave/)
+
 ## Play
 
 1. Connect the Waveshare ESP32-S3-LCD-1.54 badge to your laptop with a USB-C **data** cable.
