@@ -4,11 +4,11 @@ Participant kit for HackDev Convergence 1.0, Saturday 30 January 2027, Xsolla Cu
 
 **Start here:** [Open the participant handbook](handbook.pdf). For offline use, download the whole repository as a ZIP and extract it first. The event badge comes preloaded.
 
-## On your own laptop
+## Before you arrive
 
-Install Python 3 before the event if you plan to generate case files or use recovery. On Windows, PuTTY provides the serial terminal. Wireshark opens the Frames file and GTKWave opens the Signal file. At a prepared village station, start directly with the badge.
+Bring a laptop and a USB-C data cable. A serial terminal is the window where you type commands and read the badge’s replies. Use PuTTY on Windows or Screen on macOS and Linux. Wireshark opens the Frames case. Surfer runs in your browser for Signal, and GTKWave works offline. Install Python only if you will generate case files or restore firmware. All these tools are free.
 
-[Python](https://www.python.org/downloads/) · [PuTTY for Windows](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) · [Wireshark](https://www.wireshark.org/download.html) · [GTKWave](https://gtkwave.github.io/gtkwave/)
+**[Laptop setup](SETUP.md)** has the official downloads, steps for Windows, macOS and Linux, and a quick check for each tool. At a prepared village workstation, go straight to **Connect your badge** on page 5 of the handbook.
 
 ## Play
 
@@ -24,7 +24,7 @@ If your badge offers Frames or Signal, type `case` in the **badge terminal**. Op
 | --- | --- |
 | `py -3 tools/evidence.py CASE_ID` | `python3 tools/evidence.py CASE_ID` |
 
-Replace `CASE_ID` with the 12 characters printed by the badge. Inside `evidence/CASE_ID/`, open `relay.pcap` in Wireshark or `sensor.vcd` in GTKWave. Return to the badge terminal to submit your result. Evidence generation uses Python 3.8+ and works offline. The village crew can also supply your matching files.
+Replace `CASE_ID` with the 12 characters printed by the badge. Inside `evidence/CASE_ID/`, open `relay.pcap` in Wireshark or `sensor.vcd` in Surfer or GTKWave. Return to the badge terminal to submit your result. Evidence generation uses Python 3.8+ and works offline. The village crew can also supply your matching files.
 
 ## Recover a badge
 
