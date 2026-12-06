@@ -2,13 +2,13 @@
 
 Participant kit for HackDev Convergence 1.0, Saturday 30 January 2027, Xsolla Curine Academy, Kuala Lumpur.
 
-**Start here:** [Open the participant handbook](handbook.pdf). For offline use, download the whole repository as a ZIP and extract it first. The event badge comes preloaded.
+**Start here.** [Print the one-page quick start](quick-start.pdf) or [open the full participant handbook](handbook.pdf). For offline use, download the whole repository as a ZIP and extract it first. The event badge comes preloaded.
 
 ## Before you arrive
 
 Bring a laptop and a USB-C data cable. A serial terminal is the window where you type commands and read the badge’s replies. Use PuTTY on Windows or Screen on macOS and Linux. Wireshark opens the Frames case. Surfer runs in your browser for Signal, and GTKWave works offline. Install Python only if you will generate case files or restore firmware. All these tools are free.
 
-**[Laptop setup](SETUP.md)** has the official downloads, steps for Windows, macOS and Linux, and a quick check for each tool. At a prepared village workstation, go straight to **Connect your badge** on page 5 of the handbook.
+**[Laptop setup](SETUP.md)** has the official downloads, steps for Windows, macOS and Linux, and a quick check for each tool. At a prepared village workstation, go straight to **Connect your badge** on page 6 of the handbook.
 
 ## Play
 

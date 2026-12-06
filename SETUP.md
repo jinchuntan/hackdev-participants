@@ -1,6 +1,6 @@
 # Set up your laptop for Patient Zero
 
-The event badge comes ready to play. Bring a laptop and a USB-C cable that can transfer files. If your laptop needs a USB adapter, bring one that carries data. At a prepared village workstation, go straight to **Connect your badge** on page 5 of the [participant handbook](handbook.pdf).
+The event badge comes ready to play. Bring a laptop and a USB-C cable that can transfer files. If your laptop needs a USB adapter, bring one that carries data. At a prepared village workstation, go straight to **Connect your badge** on page 6 of the [participant handbook](handbook.pdf).
 
 All the software below is free. You need a serial terminal to start. This is the window where you type a command and read the badge’s reply. Wireshark and a waveform viewer come in later. Python is optional if the crew supplies your case files and handles recovery.
 
@@ -48,6 +48,6 @@ Python runs the kit’s scripts to make your own case files or restore a badge. 
 | macOS | Use the macOS installer from the [Python downloads page](https://www.python.org/downloads/) if needed. | `python3 --version` in Terminal |
 | Linux | Use your distribution’s Python 3. On Ubuntu or Debian, install it with `sudo apt install python3`. For firmware recovery, also install `python3-venv`. | `python3 --version` in Terminal |
 
-The evidence script needs Python **3.8 or later**. Type Python commands in a new laptop window. Keep the badge window for commands such as `brief`, `status` and `submit`. Page 15 of the handbook shows how to generate your files.
+The evidence script needs Python **3.8 or later**. Type Python commands in a new laptop window. Keep the badge window for commands such as `brief`, `status` and `submit`. Page 16 of the handbook shows how to generate your files.
 
 For Callsign, use the Hex column of an [ASCII table](https://man7.org/linux/man-pages/man7/ascii.7.html). For Parity, a calculator with programmer mode and XOR is handy. Both stages can be completed without writing code.
